@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
+    <title>About Landon Sacro</title>
+    <link rel="shortcut icon" href="img/favicon-96x96.png">
     <link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Roboto&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/nav.css">
@@ -14,12 +15,15 @@
         <!-- The header shows the logo and the page title -->
         <nav class="navbar">
             <div class="logo">
-                <img src="img/bob.svg" alt="Blue origami logo">
-                <h1>Web Dev 1</h1>
+                <img src="img/ls-logo.svg" alt="Landon Sacro LS logo">
+                <h1>Landon Sacro</h1>
             </div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">Menu <span></span></label>
             <div class="navbar-links">
                 <ul>
                     <li><a href="#bio" class="nav-links">Bio</a></li>
+                    <li><a href="#hobbies" class="nav-links">Hobbies</a></li>
                     <li><a href="#gallery" class="nav-links">Gallery</a></li>
                     <li><a href="#lit" class="nav-links">Blog</a></li>
                     <li><a href="#contact" class="nav-links">Contact Me</a></li>
@@ -31,29 +35,29 @@
         <!-- The main envelops important page content -->
         <section id="hero">
             <!-- Hero -->
-            <img src="img/avataaars.png" alt="Avatar picture of me">
+            <img src="img/landon-640w.jpg" alt="Photo of Landon Sacro">
             <div>
                 <p>Landon Sacro</p>
                 <p>Califon, New Jersey</p>
             </div>
             <!-- End Hero -->
         </section>
+        <!-- Bio -->
         <section id="bio">
-            <!-- Bio section: personal info -->
+            <h2>About Me</h2>
             <div>
-                <p>I want to be ... working in cybersecurity so I can keep people safe online.</p>
-                <p>In my free time, I enjoy playing video games and making videos. I also enjoy working on my homelab and working with computers.</p>
+                <p>Hi, I’m Landon Sacro, an Info Systems &amp; Tech Transfer student at Raritan Valley Community College. I’m interested in a future in cybersecurity because I want to help keep people safe online. I enjoy learning how computers and networks work, and I like putting that knowledge into practice through hands-on projects.</p>
+                <p>I earned my CompTIA A+ certification and have experience supporting hardware, software, and mobile devices as a help desk student aide at RVCC. Working with technology also means working with people: listening to a problem, communicating clearly, and helping someone find a solution are important parts of the work.</p>
+                <p>One project I enjoy is my homelab. I use it to store photos in a self-hosted cloud, giving me a place for my pictures without paying for a cloud-storage subscription. My setup uses Proxmox, virtual machines, and mirrored storage. Building and managing it gives me a practical way to explore systems and storage outside the classroom.</p>
             </div>
         </section>
+        <!-- Hobbies -->
         <section id="hobbies">
             <h2>My Hobbies</h2>
-            <ul>
-                <li>Playing video games</li>
-                <li>Making videos</li>
-                <li>Working on my homelab</li>
-                <li>Working with computers</li>
-            </ul>
+            <p>When I’m not studying or working with computers, I like playing video games and making videos. GTA 6 is my favorite game right now, and I usually make videos of myself playing Minecraft. Creating videos gives me another way to combine technology and creativity, from recording gameplay to editing the finished video.</p>
+            <p>I also enjoy working on my homelab and learning more about computers. My gallery shows a few things that connect to those interests: my PC, a view from my drone, and my YouTube play button alongside my One Piece collection. Together they show how much I enjoy both technology and making things.</p>
         </section>
+        <!-- Photo gallery -->
         <section id="gallery">
             <h2>Photo Gallery</h2>
             <hr>
@@ -72,6 +76,7 @@
                 <figcaption>My YouTube play button and One Piece collection</figcaption>
             </figure>
         </section>
+        <!-- Midterm walkthrough video -->
         <section id="video">
             <h2>Midterm Website Walkthrough</h2>
             <figure>
@@ -79,16 +84,31 @@
                 <figcaption>A quick screencast showing the sections of my midterm mockup site</figcaption>
             </figure>
         </section>
+        <!-- Blog article: image hover effects -->
         <article id="lit">
-            <h2>Frankenstein — Mary Shelley</h2>
+            <h2>Image Hover Effects</h2>
             <div>
-                <p>It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out.</p>
-
-                <p>We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the whole of this wretched mockery of justice I suffered living torture. It was to be decided whether the result of my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
-
-                <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most beautiful season; never did the fields bestow a more plentiful harvest or the vines yield a more luxuriant vintage, but my eyes were insensible to the charms of nature. And the same feelings which made me neglect the scenes around me caused me also to forget those friends who were so many miles absent.</p>
+                <p>Image hover effects give a website a way to respond when someone moves a pointer over an image. For my About Me page, I chose to make my gallery images grow a little when I hover over them. This lets me use the CSS topics we learned in class, including pseudo-classes, transforms, and transitions.</p>
+                <h3>What is hover?</h3>
+                <p>In the course lesson on <a href="https://youtu.be/kZs2v9CIQuk?t=642">pseudo-classes and pseudo-elements</a>, the instructor explains that link, hover, active, and visited were originally intended to select different states of hyperlinks. The lesson also points out that hover can be used on many elements besides links.</p>
+                <p>That idea also applies to images. The <code>:hover</code> pseudo-class lets me give a picture a different style while the pointer is over it. When the pointer moves away, the picture goes back to its normal style.</p>
+                <h3>Using a transform to scale an image</h3>
+                <p>In <a href="https://youtu.be/PH35-BDak0M?t=226">The Net Ninja’s CSS transforms lesson</a>, scale is described as a way to make an element bigger or smaller. A value of one represents the original scale. A value above one makes the element bigger, while a value below one makes it smaller. The lesson demonstrates scaling along the horizontal or vertical axis and explains that a single value in <code>scale()</code> affects both axes.</p>
+                <p>For my gallery, I use <code>transform: scale(1.03)</code> when an image is hovered. That makes it approximately three percent larger in both directions. I chose a small change so visitors can see the effect without the picture becoming much larger than the space around it. Move your pointer over the PC picture at the end of this article to see the example.</p>
+                <h3>Changing between states with a transition</h3>
+                <p>In <a href="https://youtu.be/Nloq6uzF8RQ?t=16">Kevin Powell’s CSS transitions lesson</a>, a transition is explained as a way to move between two states of an element rather than changing instantly. Hover and focus are examples of states that can cause a CSS property to change.</p>
+                <p>The duration determines how long the change takes. Powell demonstrates that durations can be written in seconds or milliseconds and suggests that simple transitions are often fairly quick, around 250 to 500 milliseconds. He also shows that the transition property can name the particular property being changed instead of using <code>all</code>.</p>
+                <p>The timing function affects how the change progresses. In the lesson, a linear transition moves at a constant speed, while ease-in starts slowly and ease-out slows down at the end. Ease-in-out combines those ideas: it starts slowly, speeds up, and slows down again. My image rule uses <code>transition: transform 250ms ease-in-out</code>, which combines the property, duration, and timing function. The transition is on the normal image rule so the change can be gradual when the pointer enters and when it leaves.</p>
+                <h3>Making the effect useful</h3>
+                <p>Powell’s lesson explains that animation can catch attention and improve a visitor’s experience when it is used properly. A hover effect should support the content rather than make the page difficult to use. That is why the photos and captions on my site are visible even without the effect. A visitor using a phone or tablet may not use a mouse in the same way as someone on a computer, so the meaning of the picture should not depend on hovering over it.</p>
+                <p>Working on this effect helped me connect several class topics. The pseudo-class identifies the hovered state, the transform changes the image’s scale, and the transition controls how quickly that change happens.</p>
             </div>
+            <figure>
+                <img src="img/gaming-pc-640w.jpg" alt="My desktop PC with a white case and colorful lighting around its internal components">
+                <figcaption>The photo grows by 3% on hover and returns to its original size when the pointer moves away.</figcaption>
+            </figure>
         </article>
+        <!-- Contact form -->
         <section id="contact">
             <h2>Contact Me</h2>
             <form action="https://api.web3forms.com/submit" method="post">
@@ -123,8 +143,10 @@
             </form>
         </section>
     </main>
+    <!-- Footer with repository link -->
     <footer>
         <p>&copy; 2026 Landon Sacro</p>
+        <p><a href="https://github.com/rvcc-grid/fa26-about-me-graypans">View this project on GitHub</a></p>
     </footer>
     <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
