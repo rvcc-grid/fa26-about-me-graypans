@@ -9,7 +9,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-  font-size: 30pt;
+  font-size: 2.5rem;
 }
 
 header {
@@ -53,26 +53,6 @@ footer {
   margin: 0.1em;
 }
 
-#hobbies ul {
-  padding-left: 30px;
-}
-
-#hobbies li {
-  margin: 10px 0;
-  padding: 10px;
-  border-left: 4px solid #825233;
-}
-
-#hobbies li:nth-child(odd) {
-  background-color: #663382;
-  color: #9CD4D7;
-}
-
-#hobbies li:nth-child(even) {
-  border-bottom: 2px solid #663382;
-  
-}
-
 /* Photo gallery */
 #gallery {
   max-width: 50rem;
@@ -82,7 +62,7 @@ footer {
   border-radius: 10px;
 }
 
-#gallery h2, #gallery figure {
+#gallery h2, #gallery figure, #lit figure {
   text-align: center;
 }
 
@@ -96,12 +76,12 @@ footer {
   margin: 20px 0;
 }
 
-#gallery img {
+#gallery img, #lit figure img {
   max-width: 100%;
   border-radius: 10px;
 }
 
-#gallery figcaption {
+#gallery figcaption, #lit figcaption {
   padding: 10px;
 }
 
@@ -167,6 +147,11 @@ footer {
   padding: 15px;
 }
 
+#contact legend {
+  background-color: #663382;
+  padding: 0 8px;
+}
+
 #contact label, #contact input, #contact select, #contact textarea {
   display: block;
   width: 100%;
@@ -227,6 +212,7 @@ footer {
     max-width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
   }
 
   #gallery hr {
@@ -241,3 +227,17 @@ footer {
     display: block;
   }
 }
+/* The gallery and article demonstrate the same Week 11 hover effect. */
+#gallery img, #lit figure img {
+  transition: transform 250ms ease-in-out;
+}
+
+#gallery img:hover, #lit figure img:hover {
+  transform: scale(1.03);
+}
+#hero img { max-width: 100%; border-radius: 10px; }
+footer a { color: #9CD4D7; }
+
+/* Keep article text and links readable on the light blue background. */
+#lit p:first-child::first-letter, #lit a { color: #663382; }
+
